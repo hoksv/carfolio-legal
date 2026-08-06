@@ -146,7 +146,7 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
-  margin: 0;
+  margin: 0 0 1.25rem;
 }
 
 .nav a {
